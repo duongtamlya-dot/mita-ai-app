@@ -1,0 +1,1 @@
+class o extends Error{}function s(){const n=[];let t=!1,r=null,e=null;return{push(l){n.push(l),e==null||e()},close(l){t=!0,r=l??null,e==null||e()},async*iterate(){for(;;){if(n.length){yield n.shift();continue}if(t){if(r)throw r;return}await new Promise(l=>{e=l}),e=null}}}}export{o as M,s as m};
